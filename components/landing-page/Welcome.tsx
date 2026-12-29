@@ -46,7 +46,7 @@ export const Welcome: React.FC<{}> = () => {
           <path
             d="M484.039 7.10129L0 540.259L387.122 463.215L717.718 631L1053.45 463.215L1444 540.259L949.813 0L713.375 221.154L484.039 7.10129Z"
             fill="#F6F6F8"
-            fill-opacity="0.8"
+            fillOpacity="0.8"
           />
         </svg>
         <div className="absolute top-[9px] left-[326px] overflow-hidden">

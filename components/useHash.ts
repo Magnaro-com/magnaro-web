@@ -3,8 +3,9 @@
 import React from "react";
 
 export const useHash = () => {
-  const [hash, setHash] = React.useState(window.location.hash);
+  const [hash, setHash] = React.useState("");
   React.useEffect(() => {
+    setHash(window.location.hash);
     const onHashChanged = () => setHash(window.location.hash);
     const { pushState, replaceState } = window.history;
     window.history.pushState = function (...args) {
